@@ -4,7 +4,7 @@ Use this guide on a Mac to turn a fictional Realtor referral into a follow-up dr
 
 ## 1. Get your working copy
 
-Sign in to GitHub with the account Larry invited. Accept the invitation and open the [private starter repository](https://github.com/fischerls/Internet-Media-Now-ContextOS). If the link shows a 404, check which account is signed in or ask Larry for access. If Larry gave you a ZIP directly, start with that file.
+Open the [public starter repository](https://github.com/fischerls/Internet-Media-Now-ContextOS) or [download the starter ZIP](https://github.com/fischerls/Internet-Media-Now-ContextOS/archive/refs/heads/main.zip). Anyone can download a copy without signing in.
 
 On GitHub, choose **Code → Download ZIP**. In Finder, open Downloads and double-click the ZIP if it hasn’t already expanded. Move the extracted folder to a location you’ll remember. Open it and look for README.md, business.md, pipeline.md and delivery.md. Files ending in .md are plain text. Keep the whole folder together, including its hidden skill folders.
 
