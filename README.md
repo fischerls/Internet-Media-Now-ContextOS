@@ -2,6 +2,8 @@
 
 A workspace for tracking sales conversations, follow-ups and delivery commitments with an AI assistant.
 
+**New here?** Follow the [Mac quick start](QUICKSTART.md) to download the kit, set up your assistant and practice a follow-up.
+
 ## Install on your computer
 
 Install Git and your preferred assistant (Claude Code or Codex CLI), then run:
