@@ -1,4 +1,4 @@
-# ContextOS
+# Internet Media Now ContextOS
 
 A workspace for tracking sales conversations, follow-ups and delivery commitments with an AI assistant.
 
@@ -7,8 +7,8 @@ A workspace for tracking sales conversations, follow-ups and delivery commitment
 Install Git and your preferred assistant (Claude Code or Codex CLI), then run:
 
 ```sh
-git clone https://github.com/fischerls/internet-media-now-aios.git ContextOS
-cd ContextOS
+git clone https://github.com/fischerls/Internet-Media-Now-ContextOS.git
+cd Internet-Media-Now-ContextOS
 ```
 
 Start your assistant in this folder with `claude` or `codex`. Ask “Run imn-setup and help me fill in my business profile.” The assistant reads the project instructions and uses the Markdown files in this folder as its records.
